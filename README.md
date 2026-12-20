@@ -2,7 +2,7 @@
 <!--             PING-PHANTOM39 // PURPLE NEON UNIVERSE                 -->
 <!-- ================================================================== -->
 
-<!-- ────────────────────── HERO HEADER ────────────────────── -->
+<!-- ───────────────────────── HERO HEADER ───────────────────────── -->
 
 <p align="center">
   <img
@@ -14,91 +14,62 @@
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2100&pause=650&color=E879F9&center=true&vCenter=true&repeat=true&width=900&height=46&lines=%E2%9C%A6+Welcome+to+the+Phantom+Universe+%E2%9C%A6;Linux+Explorer+%C2%B7+Systems+%26+Internals;DevOps+%26+Cloud+Infrastructure+Builder;Go+Developer+%C2%B7+Fast+Terminal+Tools;Networking+%26+Security+Lab+Enthusiast;Automating+everything+I+can.;Always+building.+Always+learning."
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2100&pause=650&color=E879F9&center=true&vCenter=true&repeat=true&width=900&height=42&lines=%E2%9C%A6+Welcome+to+the+Phantom+Universe+%E2%9C%A6;Linux+Explorer+%C2%B7+Systems+%26+Internals;DevOps+%26+Cloud+Infrastructure+Builder;Go+Developer+%C2%B7+Fast+Terminal+Tools;Networking+%26+Security+Lab+Enthusiast;Automating+everything+I+can.;Always+building.+Always+learning."
     alt="Animated Introduction"
   />
 </p>
 
 <p align="center">
   <a href="https://github.com/Ping-Phantom39">
-    <img src="https://komarev.com/ghpvc/?username=Ping-Phantom39&label=VISITORS&color=7E22CE&style=for-the-badge&labelColor=140529" alt="Profile Visitors" />
+    <img src="https://komarev.com/ghpvc/?username=Ping-Phantom39&label=VISITORS&color=6D28D9&style=for-the-badge&labelColor=0D041A" alt="Profile Visitors" />
   </a>
   <a href="https://github.com/Ping-Phantom39?tab=followers">
-    <img src="https://img.shields.io/github/followers/Ping-Phantom39?label=FOLLOWERS&style=for-the-badge&color=9333EA&labelColor=140529" alt="GitHub Followers" />
+    <img src="https://img.shields.io/github/followers/Ping-Phantom39?label=FOLLOWERS&style=for-the-badge&color=9333EA&labelColor=0D041A" alt="GitHub Followers" />
   </a>
   <a href="https://github.com/Ping-Phantom39?tab=repositories">
-    <img src="https://img.shields.io/github/stars/Ping-Phantom39?affiliations=OWNER&label=STARS&style=for-the-badge&color=C026D3&labelColor=140529" alt="Total Stars" />
+    <img src="https://img.shields.io/github/stars/Ping-Phantom39?affiliations=OWNER&label=STARS&style=for-the-badge&color=C026D3&labelColor=0D041A" alt="Total Stars" />
   </a>
-  <img src="https://img.shields.io/badge/NODE-PHANTOM--39-E879F9?style=for-the-badge&labelColor=140529" alt="Node Phantom-39" />
+  <img src="https://img.shields.io/badge/NODE-PHANTOM--39-E879F9?style=for-the-badge&labelColor=0D041A" alt="Node Phantom-39" />
 </p>
 
 <p align="center">
   <img
-    src="./assets/phantom-banner.jpg"
+    src="./assets/phantom-banner.png"
     width="100%"
     alt="Purple Neon Cyber-Phantom Constellation Artwork"
   />
 </p>
 
-<p align="center">
-  <img src="./assets/divider-neon.svg" width="100%" alt="" />
-</p>
+<!-- ───────────────────────── 01 // ABOUT ───────────────────────── -->
 
-<!-- ────────────────────── ABOUT ────────────────────── -->
-
-<h2 align="center">💜 ABOUT THE PHANTOM</h2>
+<br>
 
 <p align="center">
-  <b>Linux enthusiast &nbsp;•&nbsp; DevOps learner &nbsp;•&nbsp; Go developer &nbsp;•&nbsp; Builder of strange ideas</b>
+  <img src="./assets/section-about.svg" width="100%" alt="01 // About the Phantom" />
 </p>
 
 <p align="center">
   <img
     src="./assets/terminal-hud.svg"
     width="100%"
-    alt="Ping-Phantom39 Terminal Identity Card"
+    alt="Ping-Phantom39 Neofetch Terminal Identity Card"
   />
 </p>
 
-<table align="center">
-<tr>
-<td align="center" width="220">
-
-### 🐧 Linux
-Exploring systems,<br>servers, and internals.
-
-</td>
-<td align="center" width="220">
-
-### ⚙️ DevOps
-Automating infrastructure<br>and deployment workflows.
-
-</td>
-<td align="center" width="220">
-
-### 🐹 Go
-Building fast, useful<br>terminal applications.
-
-</td>
-<td align="center" width="220">
-
-### ☁️ Cloud
-Experimenting with<br>modern infrastructure.
-
-</td>
-</tr>
-</table>
-
 <p align="center">
-  <img src="./assets/divider-neon.svg" width="100%" alt="" />
+  <img
+    src="./assets/pillars-matrix.svg"
+    width="100%"
+    alt="Core Focus: Linux, DevOps, Go, Cloud"
+  />
 </p>
 
-<!-- ────────────────────── ORBITAL UNIVERSE ────────────────────── -->
+<!-- ───────────────────────── 02 // UNIVERSE ───────────────────────── -->
 
-<h2 align="center">🪐 PHANTOM UNIVERSE</h2>
+<br>
 
 <p align="center">
-  <i>Technologies currently orbiting my world.</i>
+  <img src="./assets/section-universe.svg" width="100%" alt="02 // Phantom Universe" />
 </p>
 
 <p align="center">
@@ -110,34 +81,30 @@ Experimenting with<br>modern infrastructure.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Linux-6D28D9?style=for-the-badge&logo=linux&logoColor=white&labelColor=140529" alt="Linux" />
-  <img src="https://img.shields.io/badge/DevOps-7E22CE?style=for-the-badge&logo=githubactions&logoColor=white&labelColor=140529" alt="DevOps" />
-  <img src="https://img.shields.io/badge/Cloud-9333EA?style=for-the-badge&logo=icloud&logoColor=white&labelColor=140529" alt="Cloud" />
-  <img src="https://img.shields.io/badge/Go-C026D3?style=for-the-badge&logo=go&logoColor=white&labelColor=140529" alt="Go" />
+  <img src="https://img.shields.io/badge/Linux-6D28D9?style=for-the-badge&logo=linux&logoColor=white&labelColor=0D041A" alt="Linux" />
+  <img src="https://img.shields.io/badge/DevOps-7E22CE?style=for-the-badge&logo=githubactions&logoColor=white&labelColor=0D041A" alt="DevOps" />
+  <img src="https://img.shields.io/badge/Cloud-9333EA?style=for-the-badge&logo=icloud&logoColor=white&labelColor=0D041A" alt="Cloud" />
+  <img src="https://img.shields.io/badge/Go-C026D3?style=for-the-badge&logo=go&logoColor=white&labelColor=0D041A" alt="Go" />
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Docker-6D28D9?style=for-the-badge&logo=docker&logoColor=white&labelColor=140529" alt="Docker" />
-  <img src="https://img.shields.io/badge/Terraform-7E22CE?style=for-the-badge&logo=terraform&logoColor=white&labelColor=140529" alt="Terraform" />
-  <img src="https://img.shields.io/badge/Ansible-9333EA?style=for-the-badge&logo=ansible&logoColor=white&labelColor=140529" alt="Ansible" />
-  <img src="https://img.shields.io/badge/AWS-A21CAF?style=for-the-badge&logo=amazonwebservices&logoColor=white&labelColor=140529" alt="AWS" />
+  <img src="https://img.shields.io/badge/Docker-6D28D9?style=for-the-badge&logo=docker&logoColor=white&labelColor=0D041A" alt="Docker" />
+  <img src="https://img.shields.io/badge/Terraform-7E22CE?style=for-the-badge&logo=terraform&logoColor=white&labelColor=0D041A" alt="Terraform" />
+  <img src="https://img.shields.io/badge/Ansible-9333EA?style=for-the-badge&logo=ansible&logoColor=white&labelColor=0D041A" alt="Ansible" />
+  <img src="https://img.shields.io/badge/AWS-A21CAF?style=for-the-badge&logo=amazonwebservices&logoColor=white&labelColor=0D041A" alt="AWS" />
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Networking-7E22CE?style=for-the-badge&logo=cisco&logoColor=white&labelColor=140529" alt="Networking" />
-  <img src="https://img.shields.io/badge/Security-9333EA?style=for-the-badge&logo=hackthebox&logoColor=white&labelColor=140529" alt="Security" />
-  <img src="https://img.shields.io/badge/Automation-C026D3?style=for-the-badge&logo=gnubash&logoColor=white&labelColor=140529" alt="Automation" />
-  <img src="https://img.shields.io/badge/Open_Source-581C87?style=for-the-badge&logo=github&logoColor=white&labelColor=140529" alt="Open Source" />
+  <img src="https://img.shields.io/badge/Networking-7E22CE?style=for-the-badge&logo=cisco&logoColor=white&labelColor=0D041A" alt="Networking" />
+  <img src="https://img.shields.io/badge/Security-9333EA?style=for-the-badge&logo=hackthebox&logoColor=white&labelColor=0D041A" alt="Security" />
+  <img src="https://img.shields.io/badge/Automation-C026D3?style=for-the-badge&logo=gnubash&logoColor=white&labelColor=0D041A" alt="Automation" />
+  <img src="https://img.shields.io/badge/Open_Source-581C87?style=for-the-badge&logo=github&logoColor=white&labelColor=0D041A" alt="Open Source" />
 </p>
 
-<p align="center">
-  <img src="./assets/divider-neon.svg" width="100%" alt="" />
-</p>
+<!-- ───────────────────────── 03 // BUILDING ───────────────────────── -->
 
-<!-- ────────────────────── WHAT I'M BUILDING ────────────────────── -->
-
-<h2 align="center">🔮 WHAT I'M BUILDING</h2>
+<br>
 
 <p align="center">
-  <i>CLI apps in Go &nbsp;·&nbsp; Containerized systems &nbsp;·&nbsp; Cloud &amp; IaC labs &nbsp;·&nbsp; Networking &amp; security experiments</i>
+  <img src="./assets/section-building.svg" width="100%" alt="03 // What I'm Building" />
 </p>
 
 <p align="center">
@@ -148,69 +115,40 @@ Experimenting with<br>modern infrastructure.
   />
 </p>
 
+<!-- ───────────────────────── 04 // TECH ARSENAL ───────────────────────── -->
+
+<br>
+
 <p align="center">
-  <b><code>IDEA</code></b>
-  &nbsp; ➜ &nbsp;
-  <b><code>EXPERIMENT</code></b>
-  &nbsp; ➜ &nbsp;
-  <b><code>BUILD</code></b>
-  &nbsp; ➜ &nbsp;
-  <b><code>BREAK</code></b>
-  &nbsp; ➜ &nbsp;
-  <b><code>LEARN</code></b>
-  &nbsp; ➜ &nbsp;
-  <b><code>EVOLVE</code></b>
+  <img src="./assets/section-arsenal.svg" width="100%" alt="04 // Tech Arsenal" />
 </p>
 
 <p align="center">
-  <img src="./assets/divider-neon.svg" width="100%" alt="" />
+  <img src="https://img.shields.io/badge/01-LANGUAGES_%26_SCRIPTING-7E22CE?style=flat-square&labelColor=0D041A" alt="Languages and Scripting" /><br><br>
+  <img src="https://skillicons.dev/icons?i=go,c,cpp,bash,html,css&theme=dark" alt="Go, C, C++, Bash, HTML, CSS" />
 </p>
 
-<!-- ────────────────────── TECH ARSENAL ────────────────────── -->
-
-<h2 align="center">⚔️ TECH ARSENAL</h2>
-
-<table align="center">
-<tr>
-<td align="center" width="460">
-
-#### Languages &amp; Scripting
-<img src="https://skillicons.dev/icons?i=go,c,cpp,bash,html,css&theme=dark" alt="Languages and Scripting" />
-
-</td>
-<td align="center" width="460">
-
-#### Infrastructure &amp; DevOps
-<img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,aws,terraform,ansible,nginx,gitlab&theme=dark" alt="Infrastructure and DevOps" />
-
-</td>
-</tr>
-<tr>
-<td align="center" width="460">
-
-#### Databases &amp; Backend
-<img src="https://skillicons.dev/icons?i=mysql,postgres,supabase&theme=dark" alt="Databases and Backend" />
-
-</td>
-<td align="center" width="460">
-
-#### Developer Environment &amp; Observability
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vim,neovim,prometheus,grafana&theme=dark" alt="Developer Environment and Observability" />
-
-</td>
-</tr>
-</table>
-
 <p align="center">
-  <img src="./assets/divider-neon.svg" width="100%" alt="" />
+  <img src="https://img.shields.io/badge/02-INFRASTRUCTURE_%26_DEVOPS-9333EA?style=flat-square&labelColor=0D041A" alt="Infrastructure and DevOps" /><br><br>
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,aws,terraform,ansible,nginx,gitlab&theme=dark" alt="Linux, Ubuntu, Docker, AWS, Terraform, Ansible, Nginx, GitLab" />
 </p>
 
-<!-- ────────────────────── 3D CONTRIBUTION GALAXY ────────────────────── -->
-
-<h2 align="center">🌌 3D CONTRIBUTION GALAXY</h2>
+<p align="center">
+  <img src="https://img.shields.io/badge/03-DATABASES_%26_BACKEND-A855F7?style=flat-square&labelColor=0D041A" alt="Databases and Backend" /><br><br>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase&theme=dark" alt="MySQL, PostgreSQL, Supabase" />
+</p>
 
 <p align="center">
-  <i>Every contribution becomes part of the Phantom universe.</i>
+  <img src="https://img.shields.io/badge/04-ENVIRONMENT_%26_OBSERVABILITY-C026D3?style=flat-square&labelColor=0D041A" alt="Environment and Observability" /><br><br>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,vim,neovim,prometheus,grafana&theme=dark" alt="Git, GitHub, VS Code, Vim, Neovim, Prometheus, Grafana" />
+</p>
+
+<!-- ───────────────────────── 05 // CONTRIBUTION GALAXY ───────────────────────── -->
+
+<br>
+
+<p align="center">
+  <img src="./assets/section-galaxy.svg" width="100%" alt="05 // Contribution Galaxy" />
 </p>
 
 <p align="center">
@@ -221,25 +159,25 @@ Experimenting with<br>modern infrastructure.
   />
 </p>
 
-<!-- ────────────────────── CONTRIBUTION SNAKE ────────────────────── -->
-
-<h2 align="center">🐍 NEON CONTRIBUTION SNAKE</h2>
+<p align="center">
+  <img src="./assets/divider-neon.svg" width="100%" alt="" />
+</p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/github-snake.svg" />
-    <img src="./assets/github-snake-dark.svg" width="100%" alt="Contribution Snake" />
+    <img src="./assets/github-snake-dark.svg" width="100%" alt="Neon Contribution Snake" />
   </picture>
 </p>
 
+<!-- ───────────────────────── 06 // TELEMETRY & STATS ───────────────────────── -->
+
+<br>
+
 <p align="center">
-  <img src="./assets/divider-neon.svg" width="100%" alt="" />
+  <img src="./assets/section-stats.svg" width="100%" alt="06 // Phantom Telemetry" />
 </p>
-
-<!-- ────────────────────── ACTIVITY CONSTELLATION ────────────────────── -->
-
-<h2 align="center">💫 ACTIVITY CONSTELLATION</h2>
 
 <p align="center">
   <img
@@ -248,10 +186,6 @@ Experimenting with<br>modern infrastructure.
     alt="Activity Constellation Graph"
   />
 </p>
-
-<!-- ────────────────────── PHANTOM STATISTICS ────────────────────── -->
-
-<h2 align="center">📊 PHANTOM STATISTICS</h2>
 
 <p align="center">
   <img
@@ -274,13 +208,13 @@ Experimenting with<br>modern infrastructure.
   />
 </p>
 
+<!-- ───────────────────────── 07 // THE PHANTOM LOOP ───────────────────────── -->
+
+<br>
+
 <p align="center">
-  <img src="./assets/divider-neon.svg" width="100%" alt="" />
+  <img src="./assets/section-loop.svg" width="100%" alt="07 // The Phantom Loop" />
 </p>
-
-<!-- ────────────────────── THE PHANTOM LOOP ────────────────────── -->
-
-<h2 align="center">🧬 THE PHANTOM LOOP</h2>
 
 <p align="center">
   <img
@@ -290,58 +224,59 @@ Experimenting with<br>modern infrastructure.
   />
 </p>
 
-<!-- ────────────────────── PHILOSOPHY & CREST ────────────────────── -->
+<!-- ───────────────────────── 08 // PHILOSOPHY & CREST ───────────────────────── -->
 
-<h2 align="center">✨ PHANTOM PHILOSOPHY</h2>
-
-<table align="center">
-<tr>
-<td align="center" width="240">
-  <img src="./assets/phantom-emblem.jpg" width="205" alt="Ping-Phantom39 Cosmic Crest Emblem" />
-</td>
-<td width="580">
-
-> **Think deeply → Build boldly → Learn constantly.**
->
-> - *Code is temporary. Understanding lasts.*
-> - *Complex systems become simple when you explore their layers.*
-> - *Break something safely, understand why it broke, then build it better.*
-> - *Build things you wish already existed.*
-> - *Curiosity is the best debugger.*
-
-</td>
-</tr>
-</table>
+<br>
 
 <p align="center">
-  <img src="./assets/divider-neon.svg" width="100%" alt="" />
+  <img src="./assets/section-philosophy.svg" width="100%" alt="08 // Phantom Philosophy" />
 </p>
-
-<!-- ────────────────────── CONNECT ────────────────────── -->
-
-<h2 align="center">🌐 CONNECT WITH THE PHANTOM</h2>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/segfau">
-    <img src="https://img.shields.io/badge/LinkedIn-CONNECT-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=140529" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://discord.com/users/hello_world.39">
-    <img src="https://img.shields.io/badge/Discord-hello__world.39-9333EA?style=for-the-badge&logo=discord&logoColor=white&labelColor=140529" alt="Discord" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/Ping-Phantom39">
-    <img src="https://img.shields.io/badge/GitHub-Ping--Phantom39-C026D3?style=for-the-badge&logo=github&logoColor=white&labelColor=140529" alt="GitHub" />
-  </a>
-</p>
-
-<!-- ────────────────────── FINAL TRANSMISSION ────────────────────── -->
-
-<h2 align="center">💜 FINAL TRANSMISSION</h2>
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2000&pause=750&color=E879F9&center=true&vCenter=true&width=900&height=44&lines=No+GUI+for+life+%E2%80%94+learn+the+terminal.;My+computer.+My+control.;Disconnected+to+reconnect.;Create+what+doesn%27t+exist.;Stay+curious.+Keep+building.;See+you+somewhere+in+the+Phantom+Universe+%E2%9C%A6"
+    src="./assets/phantom-emblem.png"
+    width="200"
+    alt="Ping-Phantom39 Circular Neon Crest Emblem"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="./assets/philosophy-manifesto.svg"
+    width="100%"
+    alt="Phantom Philosophy Manifesto"
+  />
+</p>
+
+<!-- ───────────────────────── 09 // ESTABLISH UPLINK ───────────────────────── -->
+
+<br>
+
+<p align="center">
+  <img src="./assets/section-connect.svg" width="100%" alt="09 // Establish Uplink" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/segfau">
+    <img src="./assets/btn-linkedin.svg" height="62" alt="LinkedIn — in/segfau" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://discord.com/users/hello_world.39">
+    <img src="./assets/btn-discord.svg" height="62" alt="Discord — hello_world.39" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/Ping-Phantom39">
+    <img src="./assets/btn-github.svg" height="62" alt="GitHub — @Ping-Phantom39" />
+  </a>
+</p>
+
+<!-- ───────────────────────── FINAL TRANSMISSION ───────────────────────── -->
+
+<br>
+
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2000&pause=750&color=E879F9&center=true&vCenter=true&width=900&height=40&lines=No+GUI+for+life+%E2%80%94+learn+the+terminal.;My+computer.+My+control.;Disconnected+to+reconnect.;Create+what+doesn%27t+exist.;Stay+curious.+Keep+building.;See+you+somewhere+in+the+Phantom+Universe+%E2%9C%A6"
     alt="Final Transmission"
   />
 </p>

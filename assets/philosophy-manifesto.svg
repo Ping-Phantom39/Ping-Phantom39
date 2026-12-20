@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 276" width="1100" height="276" role="img" aria-label="Phantom Philosophy Manifesto">
+  <defs>
+    <linearGradient id="phBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080113"/>
+      <stop offset="52%" stop-color="#14052B"/>
+      <stop offset="100%" stop-color="#090216"/>
+    </linearGradient>
+    <linearGradient id="phRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7E22CE"/>
+      <stop offset="50%" stop-color="#F0ABFC"/>
+      <stop offset="100%" stop-color="#581C87"/>
+    </linearGradient>
+    <linearGradient id="leftBar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F5D0FE"/>
+      <stop offset="50%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#E879F9"/>
+    </linearGradient>
+    <radialGradient id="phGlow" cx="85%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#080113" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="pfg" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="phClip"><rect x="2" y="2" width="1096" height="272" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#phClip)">
+    <rect width="1100" height="276" fill="url(#phBg)"/>
+    <rect width="1100" height="276" fill="url(#phGlow)"/>
+    <circle cx="36.3" cy="123.2" r="1.11" fill="#C084FC" opacity="0.91"><animate attributeName="opacity" values="0.23;0.91;0.23" dur="5.15s" begin="-1.13s" repeatCount="indefinite"/></circle>
+  <path d="M 32.3 123.2 L 40.3 123.2 M 36.3 119.2 L 36.3 127.2" stroke="#C084FC" stroke-width="0.65" stroke-linecap="round" opacity="0.5"><animate attributeName="opacity" values="0.15;0.82;0.15" dur="5.15s" begin="-1.13s" repeatCount="indefinite"/></path>
+  <circle cx="273.2" cy="217.5" r="0.79" fill="#DDD6FE" opacity="0.89"><animate attributeName="opacity" values="0.24;0.89;0.24" dur="4.88s" begin="-4.36s" repeatCount="indefinite"/></circle>
+  <circle cx="297.3" cy="220.4" r="0.78" fill="#DDD6FE" opacity="0.77"><animate attributeName="opacity" values="0.30;0.77;0.30" dur="2.37s" begin="-0.49s" repeatCount="indefinite"/></circle>
+  <circle cx="779.9" cy="125.8" r="1.34" fill="#DDD6FE" opacity="0.80"><animate attributeName="opacity" values="0.27;0.80;0.27" dur="2.14s" begin="-0.31s" repeatCount="indefinite"/></circle>
+  <circle cx="648.8" cy="90.7" r="0.92" fill="#DDD6FE" opacity="0.99"><animate attributeName="opacity" values="0.25;0.99;0.25" dur="2.95s" begin="-0.49s" repeatCount="indefinite"/></circle>
+  <circle cx="520.7" cy="35.0" r="0.76" fill="#E879F9" opacity="0.90"><animate attributeName="opacity" values="0.30;0.90;0.30" dur="4.42s" begin="-1.67s" repeatCount="indefinite"/></circle>
+  <circle cx="149.0" cy="180.3" r="0.78" fill="#F5D0FE" opacity="0.99"><animate attributeName="opacity" values="0.33;0.99;0.33" dur="2.33s" begin="-1.30s" repeatCount="indefinite"/></circle>
+  <circle cx="22.8" cy="23.4" r="0.71" fill="#DDD6FE" opacity="0.85"><animate attributeName="opacity" values="0.29;0.85;0.29" dur="2.79s" begin="-2.33s" repeatCount="indefinite"/></circle>
+  <circle cx="326.2" cy="239.1" r="1.87" fill="#E879F9" opacity="0.82"><animate attributeName="opacity" values="0.36;0.82;0.36" dur="4.77s" begin="-3.70s" repeatCount="indefinite"/></circle>
+  <circle cx="259.1" cy="209.4" r="1.37" fill="#FFFFFF" opacity="0.90"><animate attributeName="opacity" values="0.23;0.90;0.23" dur="3.48s" begin="-1.41s" repeatCount="indefinite"/></circle>
+  <circle cx="543.7" cy="191.2" r="0.69" fill="#FFFFFF" opacity="0.96"><animate attributeName="opacity" values="0.28;0.96;0.28" dur="2.29s" begin="-0.24s" repeatCount="indefinite"/></circle>
+  <path d="M 541.2 191.2 L 546.1 191.2 M 543.7 188.7 L 543.7 193.7" stroke="#FFFFFF" stroke-width="0.65" stroke-linecap="round" opacity="0.5"><animate attributeName="opacity" values="0.15;0.82;0.15" dur="2.29s" begin="-0.24s" repeatCount="indefinite"/></path>
+  <circle cx="472.0" cy="74.4" r="1.38" fill="#FFFFFF" opacity="0.79"><animate attributeName="opacity" values="0.36;0.79;0.36" dur="2.53s" begin="-0.13s" repeatCount="indefinite"/></circle>
+  <circle cx="641.4" cy="35.6" r="1.49" fill="#F5D0FE" opacity="0.92"><animate attributeName="opacity" values="0.25;0.92;0.25" dur="5.01s" begin="-2.22s" repeatCount="indefinite"/></circle>
+  <circle cx="307.8" cy="191.8" r="2.03" fill="#DDD6FE" opacity="0.98"><animate attributeName="opacity" values="0.18;0.98;0.18" dur="4.69s" begin="-4.08s" repeatCount="indefinite"/></circle>
+  <circle cx="952.8" cy="24.5" r="1.97" fill="#E879F9" opacity="0.82"><animate attributeName="opacity" values="0.31;0.82;0.31" dur="2.24s" begin="-1.72s" repeatCount="indefinite"/></circle>
+  <circle cx="978.2" cy="151.8" r="0.71" fill="#E879F9" opacity="0.81"><animate attributeName="opacity" values="0.22;0.81;0.22" dur="5.54s" begin="-0.82s" repeatCount="indefinite"/></circle>
+  <circle cx="825.5" cy="27.2" r="2.03" fill="#F5D0FE" opacity="0.97"><animate attributeName="opacity" values="0.32;0.97;0.32" dur="4.43s" begin="-2.10s" repeatCount="indefinite"/></circle>
+  <circle cx="943.0" cy="255.3" r="1.19" fill="#E879F9" opacity="1.00"><animate attributeName="opacity" values="0.26;1.00;0.26" dur="3.00s" begin="-1.82s" repeatCount="indefinite"/></circle>
+  <circle cx="525.8" cy="180.9" r="1.31" fill="#DDD6FE" opacity="0.79"><animate attributeName="opacity" values="0.28;0.79;0.28" dur="5.69s" begin="-1.48s" repeatCount="indefinite"/></circle>
+  <circle cx="932.6" cy="115.1" r="1.86" fill="#DDD6FE" opacity="0.91"><animate attributeName="opacity" values="0.35;0.91;0.35" dur="4.65s" begin="-4.52s" repeatCount="indefinite"/></circle>
+  <circle cx="874.7" cy="69.9" r="1.72" fill="#FFFFFF" opacity="0.95"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="3.44s" begin="-2.00s" repeatCount="indefinite"/></circle>
+  <path d="M 868.5 69.9 L 880.9 69.9 M 874.7 63.7 L 874.7 76.1" stroke="#FFFFFF" stroke-width="0.65" stroke-linecap="round" opacity="0.5"><animate attributeName="opacity" values="0.15;0.82;0.15" dur="3.44s" begin="-2.00s" repeatCount="indefinite"/></path>
+  <circle cx="29.9" cy="243.9" r="1.55" fill="#E879F9" opacity="0.95"><animate attributeName="opacity" values="0.26;0.95;0.26" dur="2.13s" begin="-1.83s" repeatCount="indefinite"/></circle>
+  <circle cx="803.1" cy="157.6" r="1.58" fill="#E879F9" opacity="0.86"><animate attributeName="opacity" values="0.22;0.86;0.22" dur="2.88s" begin="-1.45s" repeatCount="indefinite"/></circle>
+  <circle cx="578.9" cy="135.2" r="0.89" fill="#DDD6FE" opacity="0.78"><animate attributeName="opacity" values="0.22;0.78;0.22" dur="4.80s" begin="-0.80s" repeatCount="indefinite"/></circle>
+  <circle cx="123.0" cy="210.1" r="0.88" fill="#F5D0FE" opacity="0.87"><animate attributeName="opacity" values="0.31;0.87;0.31" dur="3.66s" begin="-2.01s" repeatCount="indefinite"/></circle>
+  <circle cx="470.4" cy="144.0" r="0.78" fill="#DDD6FE" opacity="0.82"><animate attributeName="opacity" values="0.21;0.82;0.21" dur="6.00s" begin="-2.08s" repeatCount="indefinite"/></circle>
+  <circle cx="64.0" cy="112.3" r="1.10" fill="#E879F9" opacity="0.95"><animate attributeName="opacity" values="0.37;0.95;0.37" dur="3.75s" begin="-0.34s" repeatCount="indefinite"/></circle>
+  <circle cx="849.9" cy="210.6" r="0.78" fill="#C084FC" opacity="0.85"><animate attributeName="opacity" values="0.17;0.85;0.17" dur="4.13s" begin="-1.81s" repeatCount="indefinite"/></circle>
+  <circle cx="918.9" cy="234.1" r="1.10" fill="#C084FC" opacity="0.85"><animate attributeName="opacity" values="0.37;0.85;0.37" dur="3.03s" begin="-0.19s" repeatCount="indefinite"/></circle>
+  <circle cx="399.9" cy="96.9" r="1.38" fill="#FFFFFF" opacity="0.90"><animate attributeName="opacity" values="0.36;0.90;0.36" dur="3.94s" begin="-3.67s" repeatCount="indefinite"/></circle>
+  <circle cx="218.2" cy="240.4" r="1.16" fill="#F5D0FE" opacity="1.00"><animate attributeName="opacity" values="0.22;1.00;0.22" dur="3.09s" begin="-3.03s" repeatCount="indefinite"/></circle>
+  <path d="M 214.1 240.4 L 222.4 240.4 M 218.2 236.2 L 218.2 244.5" stroke="#F5D0FE" stroke-width="0.65" stroke-linecap="round" opacity="0.5"><animate attributeName="opacity" values="0.15;0.82;0.15" dur="3.09s" begin="-3.03s" repeatCount="indefinite"/></path>
+  <circle cx="891.3" cy="243.6" r="0.71" fill="#FFFFFF" opacity="0.89"><animate attributeName="opacity" values="0.17;0.89;0.17" dur="3.30s" begin="-1.89s" repeatCount="indefinite"/></circle>
+  <circle cx="355.4" cy="48.4" r="1.55" fill="#F5D0FE" opacity="0.83"><animate attributeName="opacity" values="0.23;0.83;0.23" dur="4.90s" begin="-3.50s" repeatCount="indefinite"/></circle>
+  <circle cx="902.4" cy="196.1" r="1.38" fill="#F5D0FE" opacity="0.81"><animate attributeName="opacity" values="0.18;0.81;0.18" dur="5.66s" begin="-3.64s" repeatCount="indefinite"/></circle>
+    <line x1="855" y1="86" x2="922" y2="62" stroke="#A855F7" stroke-width="0.9" opacity="0.34"/>
+    <line x1="922" y1="62" x2="988" y2="108" stroke="#A855F7" stroke-width="0.9" opacity="0.34"/>
+    <line x1="988" y1="108" x2="1036" y2="76" stroke="#A855F7" stroke-width="0.9" opacity="0.34"/>
+    <line x1="988" y1="108" x2="968" y2="164" stroke="#A855F7" stroke-width="0.9" opacity="0.34"/>
+    <line x1="968" y1="164" x2="892" y2="182" stroke="#A855F7" stroke-width="0.9" opacity="0.34"/>
+    <line x1="892" y1="182" x2="855" y2="86" stroke="#A855F7" stroke-width="0.9" opacity="0.34"/>
+    <line x1="968" y1="164" x2="1024" y2="198" stroke="#A855F7" stroke-width="0.9" opacity="0.34"/>
+    <line x1="968" y1="164" x2="938" y2="224" stroke="#A855F7" stroke-width="0.9" opacity="0.34"/>
+    <line x1="892" y1="182" x2="938" y2="224" stroke="#A855F7" stroke-width="0.9" opacity="0.34"/>
+    <circle cx="855" cy="86" r="2.6" fill="#F5D0FE" opacity="0.88"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.6s" begin="0.0s" repeatCount="indefinite"/></circle>
+    <circle cx="922" cy="62" r="1.8" fill="#F5D0FE" opacity="0.88"><animate attributeName="opacity" values="0.35;1;0.35" dur="3.3s" begin="-0.4s" repeatCount="indefinite"/></circle>
+    <circle cx="988" cy="108" r="2.6" fill="#F5D0FE" opacity="0.88"><animate attributeName="opacity" values="0.35;1;0.35" dur="4.0s" begin="-0.8s" repeatCount="indefinite"/></circle>
+    <circle cx="1036" cy="76" r="1.8" fill="#F5D0FE" opacity="0.88"><animate attributeName="opacity" values="0.35;1;0.35" dur="4.7s" begin="-1.2s" repeatCount="indefinite"/></circle>
+    <circle cx="968" cy="164" r="2.6" fill="#F5D0FE" opacity="0.88"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.6s" begin="-1.6s" repeatCount="indefinite"/></circle>
+    <circle cx="892" cy="182" r="1.8" fill="#F5D0FE" opacity="0.88"><animate attributeName="opacity" values="0.35;1;0.35" dur="3.3s" begin="-2.0s" repeatCount="indefinite"/></circle>
+    <circle cx="1024" cy="198" r="2.6" fill="#F5D0FE" opacity="0.88"><animate attributeName="opacity" values="0.35;1;0.35" dur="4.0s" begin="-2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="938" cy="224" r="1.8" fill="#F5D0FE" opacity="0.88"><animate attributeName="opacity" values="0.35;1;0.35" dur="4.7s" begin="-2.8s" repeatCount="indefinite"/></circle>
+
+    <!-- Pulsing left neon quote spine -->
+    <rect x="34" y="30" width="4" height="222" rx="2" fill="url(#leftBar)" filter="url(#pfg)">
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="3.6s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Header tag -->
+    <text x="58" y="46" fill="#C084FC" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="2.2">MANIFESTO // CORE PRINCIPLES</text>
+
+    <!-- Hero quote -->
+    <text x="58" y="84" fill="#FAF5FF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="21" font-weight="800" letter-spacing="0.6" filter="url(#pfg)">“Think deeply  →  Build boldly  →  Learn constantly.”</text>
+    <rect x="58" y="96" width="540" height="1.4" rx="0.7" fill="url(#phRim)" opacity="0.6"/>
+
+    <!-- Principles -->
+    <g transform="translate(64, 124.0)"><polygon points="0,-5 5,0 0,5 -5,0" fill="#E879F9" opacity="0.88"><animate attributeName="opacity" values="0.35;1;0.35" dur="3.5s" begin="0.00s" repeatCount="indefinite"/></polygon><text x="18" y="4" fill="#EDE9FE" font-family="'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.2" letter-spacing="0.2">Code is temporary. Understanding lasts.</text></g><g transform="translate(64, 148.5)"><polygon points="0,-5 5,0 0,5 -5,0" fill="#E879F9" opacity="0.88"><animate attributeName="opacity" values="0.35;1;0.35" dur="3.5s" begin="0.45s" repeatCount="indefinite"/></polygon><text x="18" y="4" fill="#EDE9FE" font-family="'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.2" letter-spacing="0.2">Complex systems become simple when you explore their layers.</text></g><g transform="translate(64, 173.0)"><polygon points="0,-5 5,0 0,5 -5,0" fill="#E879F9" opacity="0.88"><animate attributeName="opacity" values="0.35;1;0.35" dur="3.5s" begin="0.90s" repeatCount="indefinite"/></polygon><text x="18" y="4" fill="#EDE9FE" font-family="'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.2" letter-spacing="0.2">Break something safely, understand why it broke, then build it better.</text></g><g transform="translate(64, 197.5)"><polygon points="0,-5 5,0 0,5 -5,0" fill="#E879F9" opacity="0.88"><animate attributeName="opacity" values="0.35;1;0.35" dur="3.5s" begin="1.35s" repeatCount="indefinite"/></polygon><text x="18" y="4" fill="#EDE9FE" font-family="'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.2" letter-spacing="0.2">Build things you wish already existed.</text></g><g transform="translate(64, 222.0)"><polygon points="0,-5 5,0 0,5 -5,0" fill="#E879F9" opacity="0.88"><animate attributeName="opacity" values="0.35;1;0.35" dur="3.5s" begin="1.80s" repeatCount="indefinite"/></polygon><text x="18" y="4" fill="#EDE9FE" font-family="'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.2" letter-spacing="0.2">Curiosity is the best debugger.</text></g>
+
+    <!-- Signature footer -->
+    <text x="58" y="254" fill="#A78BFA" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="2">— PING-PHANTOM39  ·  NO GUI FOR LIFE</text>
+  </g>
+
+  <rect x="1.5" y="1.5" width="1097" height="273" rx="18" fill="none" stroke="url(#phRim)" stroke-width="1.5" opacity="0.88"/>
+</svg>
