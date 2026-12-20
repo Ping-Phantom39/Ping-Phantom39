@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 386" width="1100" height="386" role="img" aria-label="Ping-Phantom39 Terminal Identity Card">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090214"/>
+      <stop offset="55%" stop-color="#110424"/>
+      <stop offset="100%" stop-color="#0A0218"/>
+    </linearGradient>
+    <linearGradient id="termBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7E22CE"/>
+      <stop offset="50%" stop-color="#E879F9"/>
+      <stop offset="100%" stop-color="#581C87"/>
+    </linearGradient>
+    <linearGradient id="headBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1A0733"/>
+      <stop offset="50%" stop-color="#260A4A"/>
+      <stop offset="100%" stop-color="#16052C"/>
+    </linearGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D946EF" stop-opacity="0.38"/>
+      <stop offset="55%" stop-color="#7E22CE" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#090214" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="tglow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="termClip">
+      <rect x="2" y="2" width="1096" height="382" rx="17"/>
+    </clipPath>
+    <path id="orbA" d="M -92 0 A 92 32 0 1 0 92 0 A 92 32 0 1 0 -92 0 Z"/>
+    <path id="orbB" d="M -78 0 A 78 28 0 1 0 78 0 A 78 28 0 1 0 -78 0 Z"/>
+  </defs>
+
+  <g clip-path="url(#termClip)">
+    <rect width="1100" height="386" fill="url(#termBg)"/>
+    <!-- subtle dot grid -->
+    <g opacity="0.16" fill="#A855F7">
+      <circle cx="32" cy="64" r="0.9"/><circle cx="32" cy="108" r="0.9"/><circle cx="32" cy="152" r="0.9"/><circle cx="32" cy="196" r="0.9"/><circle cx="32" cy="240" r="0.9"/><circle cx="32" cy="284" r="0.9"/><circle cx="32" cy="328" r="0.9"/><circle cx="32" cy="372" r="0.9"/><circle cx="76" cy="64" r="0.9"/><circle cx="76" cy="108" r="0.9"/><circle cx="76" cy="152" r="0.9"/><circle cx="76" cy="196" r="0.9"/><circle cx="76" cy="240" r="0.9"/><circle cx="76" cy="284" r="0.9"/><circle cx="76" cy="328" r="0.9"/><circle cx="76" cy="372" r="0.9"/><circle cx="120" cy="64" r="0.9"/><circle cx="120" cy="108" r="0.9"/><circle cx="120" cy="152" r="0.9"/><circle cx="120" cy="196" r="0.9"/><circle cx="120" cy="240" r="0.9"/><circle cx="120" cy="284" r="0.9"/><circle cx="120" cy="328" r="0.9"/><circle cx="120" cy="372" r="0.9"/><circle cx="164" cy="64" r="0.9"/><circle cx="164" cy="108" r="0.9"/><circle cx="164" cy="152" r="0.9"/><circle cx="164" cy="196" r="0.9"/><circle cx="164" cy="240" r="0.9"/><circle cx="164" cy="284" r="0.9"/><circle cx="164" cy="328" r="0.9"/><circle cx="164" cy="372" r="0.9"/><circle cx="208" cy="64" r="0.9"/><circle cx="208" cy="108" r="0.9"/><circle cx="208" cy="152" r="0.9"/><circle cx="208" cy="196" r="0.9"/><circle cx="208" cy="240" r="0.9"/><circle cx="208" cy="284" r="0.9"/><circle cx="208" cy="328" r="0.9"/><circle cx="208" cy="372" r="0.9"/><circle cx="252" cy="64" r="0.9"/><circle cx="252" cy="108" r="0.9"/><circle cx="252" cy="152" r="0.9"/><circle cx="252" cy="196" r="0.9"/><circle cx="252" cy="240" r="0.9"/><circle cx="252" cy="284" r="0.9"/><circle cx="252" cy="328" r="0.9"/><circle cx="252" cy="372" r="0.9"/><circle cx="296" cy="64" r="0.9"/><circle cx="296" cy="108" r="0.9"/><circle cx="296" cy="152" r="0.9"/><circle cx="296" cy="196" r="0.9"/><circle cx="296" cy="240" r="0.9"/><circle cx="296" cy="284" r="0.9"/><circle cx="296" cy="328" r="0.9"/><circle cx="296" cy="372" r="0.9"/><circle cx="340" cy="64" r="0.9"/><circle cx="340" cy="108" r="0.9"/><circle cx="340" cy="152" r="0.9"/><circle cx="340" cy="196" r="0.9"/><circle cx="340" cy="240" r="0.9"/><circle cx="340" cy="284" r="0.9"/><circle cx="340" cy="328" r="0.9"/><circle cx="340" cy="372" r="0.9"/><circle cx="384" cy="64" r="0.9"/><circle cx="384" cy="108" r="0.9"/><circle cx="384" cy="152" r="0.9"/><circle cx="384" cy="196" r="0.9"/><circle cx="384" cy="240" r="0.9"/><circle cx="384" cy="284" r="0.9"/><circle cx="384" cy="328" r="0.9"/><circle cx="384" cy="372" r="0.9"/><circle cx="428" cy="64" r="0.9"/><circle cx="428" cy="108" r="0.9"/><circle cx="428" cy="152" r="0.9"/><circle cx="428" cy="196" r="0.9"/><circle cx="428" cy="240" r="0.9"/><circle cx="428" cy="284" r="0.9"/><circle cx="428" cy="328" r="0.9"/><circle cx="428" cy="372" r="0.9"/><circle cx="472" cy="64" r="0.9"/><circle cx="472" cy="108" r="0.9"/><circle cx="472" cy="152" r="0.9"/><circle cx="472" cy="196" r="0.9"/><circle cx="472" cy="240" r="0.9"/><circle cx="472" cy="284" r="0.9"/><circle cx="472" cy="328" r="0.9"/><circle cx="472" cy="372" r="0.9"/><circle cx="516" cy="64" r="0.9"/><circle cx="516" cy="108" r="0.9"/><circle cx="516" cy="152" r="0.9"/><circle cx="516" cy="196" r="0.9"/><circle cx="516" cy="240" r="0.9"/><circle cx="516" cy="284" r="0.9"/><circle cx="516" cy="328" r="0.9"/><circle cx="516" cy="372" r="0.9"/><circle cx="560" cy="64" r="0.9"/><circle cx="560" cy="108" r="0.9"/><circle cx="560" cy="152" r="0.9"/><circle cx="560" cy="196" r="0.9"/><circle cx="560" cy="240" r="0.9"/><circle cx="560" cy="284" r="0.9"/><circle cx="560" cy="328" r="0.9"/><circle cx="560" cy="372" r="0.9"/><circle cx="604" cy="64" r="0.9"/><circle cx="604" cy="108" r="0.9"/><circle cx="604" cy="152" r="0.9"/><circle cx="604" cy="196" r="0.9"/><circle cx="604" cy="240" r="0.9"/><circle cx="604" cy="284" r="0.9"/><circle cx="604" cy="328" r="0.9"/><circle cx="604" cy="372" r="0.9"/><circle cx="648" cy="64" r="0.9"/><circle cx="648" cy="108" r="0.9"/><circle cx="648" cy="152" r="0.9"/><circle cx="648" cy="196" r="0.9"/><circle cx="648" cy="240" r="0.9"/><circle cx="648" cy="284" r="0.9"/><circle cx="648" cy="328" r="0.9"/><circle cx="648" cy="372" r="0.9"/><circle cx="692" cy="64" r="0.9"/><circle cx="692" cy="108" r="0.9"/><circle cx="692" cy="152" r="0.9"/><circle cx="692" cy="196" r="0.9"/><circle cx="692" cy="240" r="0.9"/><circle cx="692" cy="284" r="0.9"/><circle cx="692" cy="328" r="0.9"/><circle cx="692" cy="372" r="0.9"/><circle cx="736" cy="64" r="0.9"/><circle cx="736" cy="108" r="0.9"/><circle cx="736" cy="152" r="0.9"/><circle cx="736" cy="196" r="0.9"/><circle cx="736" cy="240" r="0.9"/><circle cx="736" cy="284" r="0.9"/><circle cx="736" cy="328" r="0.9"/><circle cx="736" cy="372" r="0.9"/><circle cx="780" cy="64" r="0.9"/><circle cx="780" cy="108" r="0.9"/><circle cx="780" cy="152" r="0.9"/><circle cx="780" cy="196" r="0.9"/><circle cx="780" cy="240" r="0.9"/><circle cx="780" cy="284" r="0.9"/><circle cx="780" cy="328" r="0.9"/><circle cx="780" cy="372" r="0.9"/><circle cx="824" cy="64" r="0.9"/><circle cx="824" cy="108" r="0.9"/><circle cx="824" cy="152" r="0.9"/><circle cx="824" cy="196" r="0.9"/><circle cx="824" cy="240" r="0.9"/><circle cx="824" cy="284" r="0.9"/><circle cx="824" cy="328" r="0.9"/><circle cx="824" cy="372" r="0.9"/><circle cx="868" cy="64" r="0.9"/><circle cx="868" cy="108" r="0.9"/><circle cx="868" cy="152" r="0.9"/><circle cx="868" cy="196" r="0.9"/><circle cx="868" cy="240" r="0.9"/><circle cx="868" cy="284" r="0.9"/><circle cx="868" cy="328" r="0.9"/><circle cx="868" cy="372" r="0.9"/><circle cx="912" cy="64" r="0.9"/><circle cx="912" cy="108" r="0.9"/><circle cx="912" cy="152" r="0.9"/><circle cx="912" cy="196" r="0.9"/><circle cx="912" cy="240" r="0.9"/><circle cx="912" cy="284" r="0.9"/><circle cx="912" cy="328" r="0.9"/><circle cx="912" cy="372" r="0.9"/><circle cx="956" cy="64" r="0.9"/><circle cx="956" cy="108" r="0.9"/><circle cx="956" cy="152" r="0.9"/><circle cx="956" cy="196" r="0.9"/><circle cx="956" cy="240" r="0.9"/><circle cx="956" cy="284" r="0.9"/><circle cx="956" cy="328" r="0.9"/><circle cx="956" cy="372" r="0.9"/><circle cx="1000" cy="64" r="0.9"/><circle cx="1000" cy="108" r="0.9"/><circle cx="1000" cy="152" r="0.9"/><circle cx="1000" cy="196" r="0.9"/><circle cx="1000" cy="240" r="0.9"/><circle cx="1000" cy="284" r="0.9"/><circle cx="1000" cy="328" r="0.9"/><circle cx="1000" cy="372" r="0.9"/><circle cx="1044" cy="64" r="0.9"/><circle cx="1044" cy="108" r="0.9"/><circle cx="1044" cy="152" r="0.9"/><circle cx="1044" cy="196" r="0.9"/><circle cx="1044" cy="240" r="0.9"/><circle cx="1044" cy="284" r="0.9"/><circle cx="1044" cy="328" r="0.9"/><circle cx="1044" cy="372" r="0.9"/>
+    </g>
+
+    <!-- Titlebar -->
+    <rect x="0" y="0" width="1100" height="42" fill="url(#headBar)"/>
+    <line x1="0" y1="42" x2="1100" y2="42" stroke="#6B21A8" stroke-width="1" opacity="0.85"/>
+    <circle cx="24" cy="21" r="6" fill="#7E22CE"/>
+    <circle cx="44" cy="21" r="6" fill="#C026D3"/>
+    <circle cx="64" cy="21" r="6" fill="#F0ABFC"/>
+    <text x="550" y="26" text-anchor="middle" fill="#D8B4FE" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" letter-spacing="1.2">phantom@universe: ~/identity — bash</text>
+    <rect x="978" y="10" width="96" height="22" rx="11" fill="#1E0838" stroke="#9333EA" stroke-width="1"/>
+    <circle cx="994" cy="21" r="3.2" fill="#F0ABFC">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="1034" y="25" text-anchor="middle" fill="#E9D5FF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1">TTY-01</text>
+
+    <!-- Left emblem panel -->
+    <circle cx="186" cy="196" r="126" fill="url(#coreGlow)"/>
+    <!-- Radar ping -->
+    <circle cx="186" cy="196" r="46" fill="none" stroke="#C084FC" stroke-width="1.2">
+      <animate attributeName="r" values="46;118" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.55;0" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Tilted orbital electrons -->
+    <g transform="translate(186, 196)">
+      <g transform="rotate(-24)">
+        <use href="#orbA" fill="none" stroke="#A855F7" stroke-width="1.2" opacity="0.65"/>
+        <circle r="4.2" fill="#F5D0FE" filter="url(#tglow)">
+          <animateMotion dur="5.8s" repeatCount="indefinite">
+            <mpath href="#orbA"/>
+          </animateMotion>
+        </circle>
+      </g>
+      <g transform="rotate(32)">
+        <use href="#orbB" fill="none" stroke="#E879F9" stroke-width="1.1" opacity="0.6" stroke-dasharray="6 4"/>
+        <circle r="3.6" fill="#C084FC" filter="url(#tglow)">
+          <animateMotion dur="7.4s" begin="-2.1s" repeatCount="indefinite">
+            <mpath href="#orbB"/>
+          </animateMotion>
+        </circle>
+      </g>
+
+      <!-- Hex shield -->
+      <polygon points="0,-64 55,-32 55,32 0,64 -55,32 -55,-32" fill="#140429" fill-opacity="0.92" stroke="#C084FC" stroke-width="2" filter="url(#tglow)"/>
+      <polygon points="0,-54 46,-27 46,27 0,54 -46,27 -46,-27" fill="none" stroke="#7E22CE" stroke-width="1" stroke-dasharray="6 4"/>
+
+      <!-- Minimal hooded Phantom silhouette -->
+      <path d="M 0 -34 C 22 -34 30 -14 28 8 L 24 24 L 14 16 L 6 26 L 0 18 L -6 26 L -14 16 L -24 24 L -28 8 C -30 -14 -22 -34 0 -34 Z" fill="#2E0A59" stroke="#F0ABFC" stroke-width="1.8"/>
+      <!-- Glowing visor eyes -->
+      <path d="M -13 -6 L -4 -3 L -13 1 Z" fill="#F5D0FE" filter="url(#tglow)">
+        <animate attributeName="opacity" values="0.7;1;0.7" dur="2.2s" repeatCount="indefinite"/>
+      </path>
+      <path d="M 13 -6 L 4 -3 L 13 1 Z" fill="#F5D0FE" filter="url(#tglow)">
+        <animate attributeName="opacity" values="0.7;1;0.7" dur="2.2s" repeatCount="indefinite"/>
+      </path>
+      <!-- Tiny forehead diamond -->
+      <polygon points="0,-24 3.5,-18 0,-12 -3.5,-18" fill="#E879F9" opacity="0.9"/>
+    </g>
+
+    <text x="186" y="318" text-anchor="middle" fill="#F5D0FE" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="2.4">PING-PHANTOM39</text>
+    <text x="186" y="339" text-anchor="middle" fill="#A78BFA" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2">STATUS: CREATING</text>
+
+    <!-- Vertical divider -->
+    <line x1="354" y1="68" x2="354" y2="354" stroke="#581C87" stroke-width="1.2" opacity="0.75"/>
+
+    <!-- Command prompt line -->
+    <text x="384" y="84" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">
+      <tspan fill="#E879F9">phantom@universe</tspan>
+      <tspan fill="#94A3B8">:</tspan>
+      <tspan fill="#C084FC">~</tspan>
+      <tspan fill="#F5D0FE">$ </tspan>
+      <tspan fill="#F8FAFC" font-weight="500">neofetch --phantom-profile</tspan>
+    </text>
+    <line x1="384" y1="95" x2="1056" y2="95" stroke="#4C1D95" stroke-width="1" stroke-dasharray="4 4"/>
+
+    <!-- Spec rows -->
+    <g transform="translate(384, 118)"><circle cx="0" cy="-4.5" r="2.8" fill="#E879F9" opacity="0.9"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.4s" begin="0.00s" repeatCount="indefinite"/></circle><text x="14" y="0" fill="#E879F9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">OS       </text><text x="96" y="0" fill="#7E22CE" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">::</text><text x="122" y="0" fill="#EDE9FE" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2">Linux  ·  Systems, Servers &amp; Kernel Internals</text></g><g transform="translate(384, 145)"><circle cx="0" cy="-4.5" r="2.8" fill="#C084FC" opacity="0.9"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.4s" begin="0.25s" repeatCount="indefinite"/></circle><text x="14" y="0" fill="#C084FC" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">ROLE     </text><text x="96" y="0" fill="#7E22CE" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">::</text><text x="122" y="0" fill="#EDE9FE" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2">DevOps  ·  Cloud Infrastructure &amp; Automation</text></g><g transform="translate(384, 172)"><circle cx="0" cy="-4.5" r="2.8" fill="#F0ABFC" opacity="0.9"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.4s" begin="0.50s" repeatCount="indefinite"/></circle><text x="14" y="0" fill="#F0ABFC" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">CRAFT    </text><text x="96" y="0" fill="#7E22CE" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">::</text><text x="122" y="0" fill="#EDE9FE" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2">Go  ·  Fast, Clean Terminal Applications</text></g><g transform="translate(384, 199)"><circle cx="0" cy="-4.5" r="2.8" fill="#C084FC" opacity="0.9"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.4s" begin="0.75s" repeatCount="indefinite"/></circle><text x="14" y="0" fill="#C084FC" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">INFRA    </text><text x="96" y="0" fill="#7E22CE" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">::</text><text x="122" y="0" fill="#EDE9FE" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2">Docker · Terraform · Ansible · AWS · Nginx</text></g><g transform="translate(384, 226)"><circle cx="0" cy="-4.5" r="2.8" fill="#A78BFA" opacity="0.9"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.4s" begin="1.00s" repeatCount="indefinite"/></circle><text x="14" y="0" fill="#A78BFA" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">DATA     </text><text x="96" y="0" fill="#7E22CE" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">::</text><text x="122" y="0" fill="#EDE9FE" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2">MySQL · PostgreSQL · Supabase</text></g><g transform="translate(384, 253)"><circle cx="0" cy="-4.5" r="2.8" fill="#E879F9" opacity="0.9"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.4s" begin="1.25s" repeatCount="indefinite"/></circle><text x="14" y="0" fill="#E879F9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">SECURITY </text><text x="96" y="0" fill="#7E22CE" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">::</text><text x="122" y="0" fill="#EDE9FE" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2">Networking Labs · Hardening · Exploration</text></g><g transform="translate(384, 280)"><circle cx="0" cy="-4.5" r="2.8" fill="#C084FC" opacity="0.9"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.4s" begin="1.50s" repeatCount="indefinite"/></circle><text x="14" y="0" fill="#C084FC" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">TOOLKIT  </text><text x="96" y="0" fill="#7E22CE" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">::</text><text x="122" y="0" fill="#EDE9FE" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2">Neovim · Vim · Git · Prometheus · Grafana</text></g><g transform="translate(384, 307)"><circle cx="0" cy="-4.5" r="2.8" fill="#F5D0FE" opacity="0.9"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.4s" begin="1.75s" repeatCount="indefinite"/></circle><text x="14" y="0" fill="#F5D0FE" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">CREED    </text><text x="96" y="0" fill="#7E22CE" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">::</text><text x="122" y="0" fill="#EDE9FE" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2">&quot;No GUI for life — learn the terminal.&quot;</text></g>
+
+    <!-- Palette swatches -->
+    <rect x="384" y="330" width="22" height="12" rx="3" fill="#1E1B4B" opacity="0.92"><animate attributeName="opacity" values="0.72;1;0.72" dur="3.2s" begin="0.00s" repeatCount="indefinite"/></rect><rect x="415" y="330" width="22" height="12" rx="3" fill="#3B0764" opacity="0.92"><animate attributeName="opacity" values="0.72;1;0.72" dur="3.2s" begin="0.18s" repeatCount="indefinite"/></rect><rect x="446" y="330" width="22" height="12" rx="3" fill="#581C87" opacity="0.92"><animate attributeName="opacity" values="0.72;1;0.72" dur="3.2s" begin="0.36s" repeatCount="indefinite"/></rect><rect x="477" y="330" width="22" height="12" rx="3" fill="#7E22CE" opacity="0.92"><animate attributeName="opacity" values="0.72;1;0.72" dur="3.2s" begin="0.54s" repeatCount="indefinite"/></rect><rect x="508" y="330" width="22" height="12" rx="3" fill="#9333EA" opacity="0.92"><animate attributeName="opacity" values="0.72;1;0.72" dur="3.2s" begin="0.72s" repeatCount="indefinite"/></rect><rect x="539" y="330" width="22" height="12" rx="3" fill="#A855F7" opacity="0.92"><animate attributeName="opacity" values="0.72;1;0.72" dur="3.2s" begin="0.90s" repeatCount="indefinite"/></rect><rect x="570" y="330" width="22" height="12" rx="3" fill="#C084FC" opacity="0.92"><animate attributeName="opacity" values="0.72;1;0.72" dur="3.2s" begin="1.08s" repeatCount="indefinite"/></rect><rect x="601" y="330" width="22" height="12" rx="3" fill="#E879F9" opacity="0.92"><animate attributeName="opacity" values="0.72;1;0.72" dur="3.2s" begin="1.26s" repeatCount="indefinite"/></rect><rect x="632" y="330" width="22" height="12" rx="3" fill="#F5D0FE" opacity="0.92"><animate attributeName="opacity" values="0.72;1;0.72" dur="3.2s" begin="1.44s" repeatCount="indefinite"/></rect>
+
+    <!-- Bottom prompt with blinking cursor -->
+    <text x="712" y="341" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#C4B5FD">
+      <tspan fill="#E879F9">$</tspan> echo $ENERGY <tspan fill="#A855F7">→</tspan> <tspan fill="#F5D0FE" font-weight="700">∞</tspan>
+    </text>
+    <rect x="880" y="328" width="9" height="15" rx="1.5" fill="#E879F9" filter="url(#tglow)">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="1.05s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Right bottom corner telemetry -->
+    <text x="1062" y="366" text-anchor="end" fill="#A78BFA" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" letter-spacing="1.4" opacity="0.88">UPTIME: ALWAYS LEARNING</text>
+  </g>
+
+  <rect x="1.5" y="1.5" width="1097" height="383" rx="17" fill="none" stroke="url(#termBorder)" stroke-width="1.8" opacity="0.85"/>
+</svg>

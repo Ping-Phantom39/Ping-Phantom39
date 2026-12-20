@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 196" width="1100" height="196" role="img" aria-label="The Phantom Loop: Explore, Understand, Build, Break, Debug, Automate, Evolve, Repeat">
+  <defs>
+    <linearGradient id="lpBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080113"/>
+      <stop offset="50%" stop-color="#13042A"/>
+      <stop offset="100%" stop-color="#070112"/>
+    </linearGradient>
+    <linearGradient id="lpStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7E22CE"/>
+      <stop offset="50%" stop-color="#F0ABFC"/>
+      <stop offset="100%" stop-color="#7E22CE"/>
+    </linearGradient>
+    <filter id="lglow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <path id="loopFull" d="M 84 76 L 1016 76 C 1076 76, 1076 152, 996 152 L 104 152 C 24 152, 24 76, 84 76"/>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="1097" height="193" rx="18" fill="url(#lpBg)" stroke="#6B21A8" stroke-width="1.5"/>
+
+  <text x="28" y="28" fill="#C084FC" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="2">PIPELINE // THE PHANTOM LOOP</text>
+  <text x="1072" y="28" text-anchor="end" fill="#A78BFA" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.8">REPEAT: ∞</text>
+
+  <!-- Main circuit conduit -->
+  <use href="#loopFull" fill="none" stroke="url(#lpStroke)" stroke-width="2" opacity="0.52"/>
+  <use href="#loopFull" fill="none" stroke="#E879F9" stroke-width="1.2" stroke-dasharray="6 8" opacity="0.45"/>
+
+  <!-- Moving energy packets along full loop -->
+  <circle r="5" fill="#F5D0FE" filter="url(#lglow)">
+    <animateMotion dur="5.6s" repeatCount="indefinite">
+      <mpath href="#loopFull"/>
+    </animateMotion>
+  </circle>
+  <circle r="4" fill="#A855F7" filter="url(#lglow)">
+    <animateMotion dur="5.6s" begin="-2.8s" repeatCount="indefinite">
+      <mpath href="#loopFull"/>
+    </animateMotion>
+  </circle>
+
+  <!-- Step pill nodes -->
+  <g transform="translate(84.0, 76)"><rect x="-53.0" y="-23" width="106.0" height="46" rx="12" fill="#130529" fill-opacity="1" stroke="#C084FC" stroke-width="1.6"/><rect x="-53.0" y="-23" width="106.0" height="46" rx="12" fill="none" stroke="#F5D0FE" stroke-width="2.6" filter="url(#lglow)" opacity="0"><animate attributeName="opacity" values="0;0.95;0;0" keyTimes="0;0.08;0.22;1" dur="5.6s" begin="0.00s" repeatCount="indefinite"/></rect><text x="0" y="-5" text-anchor="middle" fill="#C084FC" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="700" letter-spacing="1.6" opacity="0.88">01</text><text x="0" y="11" text-anchor="middle" fill="#FAF5FF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" font-weight="800" letter-spacing="1.1">EXPLORE</text></g><g transform="translate(239.3, 76)"><rect x="-59.0" y="-23" width="118.0" height="46" rx="12" fill="#130529" fill-opacity="1" stroke="#A855F7" stroke-width="1.6"/><rect x="-59.0" y="-23" width="118.0" height="46" rx="12" fill="none" stroke="#F5D0FE" stroke-width="2.6" filter="url(#lglow)" opacity="0"><animate attributeName="opacity" values="0;0.95;0;0" keyTimes="0;0.08;0.22;1" dur="5.6s" begin="0.80s" repeatCount="indefinite"/></rect><text x="0" y="-5" text-anchor="middle" fill="#A855F7" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="700" letter-spacing="1.6" opacity="0.88">02</text><text x="0" y="11" text-anchor="middle" fill="#FAF5FF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" font-weight="800" letter-spacing="1.1">UNDERSTAND</text></g><g transform="translate(394.7, 76)"><rect x="-53.0" y="-23" width="106.0" height="46" rx="12" fill="#130529" fill-opacity="1" stroke="#E879F9" stroke-width="1.6"/><rect x="-53.0" y="-23" width="106.0" height="46" rx="12" fill="none" stroke="#F5D0FE" stroke-width="2.6" filter="url(#lglow)" opacity="0"><animate attributeName="opacity" values="0;0.95;0;0" keyTimes="0;0.08;0.22;1" dur="5.6s" begin="1.60s" repeatCount="indefinite"/></rect><text x="0" y="-5" text-anchor="middle" fill="#E879F9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="700" letter-spacing="1.6" opacity="0.88">03</text><text x="0" y="11" text-anchor="middle" fill="#FAF5FF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" font-weight="800" letter-spacing="1.1">BUILD</text></g><g transform="translate(550.0, 76)"><rect x="-53.0" y="-23" width="106.0" height="46" rx="12" fill="#130529" fill-opacity="1" stroke="#F0ABFC" stroke-width="1.6"/><rect x="-53.0" y="-23" width="106.0" height="46" rx="12" fill="none" stroke="#F5D0FE" stroke-width="2.6" filter="url(#lglow)" opacity="0"><animate attributeName="opacity" values="0;0.95;0;0" keyTimes="0;0.08;0.22;1" dur="5.6s" begin="2.40s" repeatCount="indefinite"/></rect><text x="0" y="-5" text-anchor="middle" fill="#F0ABFC" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="700" letter-spacing="1.6" opacity="0.88">04</text><text x="0" y="11" text-anchor="middle" fill="#FAF5FF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" font-weight="800" letter-spacing="1.1">BREAK</text></g><g transform="translate(705.3, 76)"><rect x="-53.0" y="-23" width="106.0" height="46" rx="12" fill="#130529" fill-opacity="1" stroke="#D946EF" stroke-width="1.6"/><rect x="-53.0" y="-23" width="106.0" height="46" rx="12" fill="none" stroke="#F5D0FE" stroke-width="2.6" filter="url(#lglow)" opacity="0"><animate attributeName="opacity" values="0;0.95;0;0" keyTimes="0;0.08;0.22;1" dur="5.6s" begin="3.20s" repeatCount="indefinite"/></rect><text x="0" y="-5" text-anchor="middle" fill="#D946EF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="700" letter-spacing="1.6" opacity="0.88">05</text><text x="0" y="11" text-anchor="middle" fill="#FAF5FF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" font-weight="800" letter-spacing="1.1">DEBUG</text></g><g transform="translate(860.7, 76)"><rect x="-53.0" y="-23" width="106.0" height="46" rx="12" fill="#130529" fill-opacity="1" stroke="#A855F7" stroke-width="1.6"/><rect x="-53.0" y="-23" width="106.0" height="46" rx="12" fill="none" stroke="#F5D0FE" stroke-width="2.6" filter="url(#lglow)" opacity="0"><animate attributeName="opacity" values="0;0.95;0;0" keyTimes="0;0.08;0.22;1" dur="5.6s" begin="4.00s" repeatCount="indefinite"/></rect><text x="0" y="-5" text-anchor="middle" fill="#A855F7" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="700" letter-spacing="1.6" opacity="0.88">06</text><text x="0" y="11" text-anchor="middle" fill="#FAF5FF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" font-weight="800" letter-spacing="1.1">AUTOMATE</text></g><g transform="translate(1016.0, 76)"><rect x="-53.0" y="-23" width="106.0" height="46" rx="12" fill="#130529" fill-opacity="1" stroke="#F5D0FE" stroke-width="1.6"/><rect x="-53.0" y="-23" width="106.0" height="46" rx="12" fill="none" stroke="#F5D0FE" stroke-width="2.6" filter="url(#lglow)" opacity="0"><animate attributeName="opacity" values="0;0.95;0;0" keyTimes="0;0.08;0.22;1" dur="5.6s" begin="4.80s" repeatCount="indefinite"/></rect><text x="0" y="-5" text-anchor="middle" fill="#F5D0FE" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="700" letter-spacing="1.6" opacity="0.88">07</text><text x="0" y="11" text-anchor="middle" fill="#FAF5FF" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" font-weight="800" letter-spacing="1.1">EVOLVE</text></g>
+
+  <!-- Bottom infinity emblem -->
+  <g transform="translate(550, 152)">
+    <rect x="-112" y="-15" width="224" height="30" rx="15" fill="#180631" stroke="#E879F9" stroke-width="1.4" filter="url(#lglow)"/>
+    <text x="0" y="4.5" text-anchor="middle" fill="#F5D0FE" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="800" letter-spacing="2">∞  ALWAYS EVOLVING</text>
+  </g>
+</svg>
