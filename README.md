@@ -115,6 +115,10 @@
   />
 </p>
 
+<p align="center">
+  🎮 <a href="https://pingphantom.itch.io/circuitrush"><b>Play my game here</b></a>
+</p>
+
 <!-- ───────────────────────── 04 // TECH ARSENAL ───────────────────────── -->
 
 <br>
